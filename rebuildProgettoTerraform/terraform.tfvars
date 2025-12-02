@@ -1,0 +1,5 @@
+rg_name1 = "resource_group1"
+rg_name2 = "resoursce_group2"
+rg_monitoring = "resource_group_monitoring"
+storage1 = "storagetf1"
+storage2 = "storagetf2"
